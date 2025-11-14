@@ -1,2 +1,4 @@
 # reddit-stock-sentiment-analyzer
-Personal stock sentiment analysis tool using Reddit API and Python
+Personal tool to track stock sentiment from Reddit discussions.
+
+Uses Python, PRAW, and VADER sentiment analysis.
